@@ -8,6 +8,7 @@
 
 ### ChannelProxyServer が内部で保持する
 
-## 異なるサーバー間でやりとりする必要のあるデータ
+## 異なるサーバー間でやりとりする必要のあるデータ（managerが保つデータ）
 
-- ↑にある acutual addr へのmapぐらいかな。
+- 各サーバーの listen port
+- ↑にある acutual addr へのmap（取得は login serverだけど、使うのは world serverなど）
